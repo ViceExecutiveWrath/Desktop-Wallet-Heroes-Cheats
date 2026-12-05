@@ -4,7 +4,7 @@
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=COINS+%2B+RESOURCE+EDITOR;HERO+UPGRADES;GAME+SPEED+CONTROL" width="100%" alt="Coins and resource editor · Hero upgrades · Game speed control" /></p>
 
-<p align="center"><a href="https://gitapp.click/app/desktop-wallet-heroes"><img src="https://img.shields.io/badge/Download-Wallet%20Heroes-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Desktop Wallet Heroes Cheats" /></a> &nbsp; <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a></p>
+<p align="center"><a href="https://gitapp.best/app/desktop-wallet-heroes"><img src="https://img.shields.io/badge/Download-Wallet%20Heroes-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Desktop Wallet Heroes Cheats" /></a> &nbsp; <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a></p>
 
 Desktop Wallet Heroes Cheats is a Windows trainer for single-player users who want to adjust in-game currency, resources, hero progression, upgrades, and game speed.
 
@@ -51,7 +51,7 @@ Desktop Wallet Heroes Cheats is a Windows trainer for single-player users who wa
 
 ## Installation
 
-1. Visit the [download page](https://gitapp.click/app/desktop-wallet-heroes) and download the trainer archive.
+1. Visit the [download page](https://gitapp.best/app/desktop-wallet-heroes) and download the trainer archive.
 2. Verify the downloaded files.
 3. Extract the archive using the password below.
 4. Follow the included trainer documentation and configure your preferred modifications.
@@ -62,4 +62,4 @@ Desktop Wallet Heroes Cheats is a Windows trainer for single-player users who wa
 123
 ```
 
-<p align="center"><a href="https://gitapp.click/app/desktop-wallet-heroes"><img src="https://img.shields.io/badge/Download-Wallet%20Heroes-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Desktop Wallet Heroes Cheats" /></a> &nbsp; <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a></p>
+<p align="center"><a href="https://gitapp.best/app/desktop-wallet-heroes"><img src="https://img.shields.io/badge/Download-Wallet%20Heroes-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Desktop Wallet Heroes Cheats" /></a> &nbsp; <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a></p>
